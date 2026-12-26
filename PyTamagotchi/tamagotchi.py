@@ -34,7 +34,7 @@ class Tamagotchi:
         self.vivo = True
         self.mensaje.config(text="¡Ha nacido tu mascota!")
         self.actualizar()
-        self.reloj = self.ventana.after(3000, self.pasar_tiempo)
+        self.reloj = self.ventana.after(6000, self.pasar_tiempo)
 
     def pasar_tiempo(self):
         self.edad += 1
